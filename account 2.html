@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>Step 1: Account</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .container { width: 400px; margin: auto; border: 1px solid #ccc; padding: 20px; }
+    .steps { background: #eee; padding: 10px; }
+    .active { background: #05aa23; color: #fff; padding: 10px; }
+    input { width: 100%; padding: 8px; margin: 6px 0; }
+    .buttons { text-align: right; }
+    button { padding: 8px 15px; border: none; background: #3b82f6; color: #fff; cursor: pointer; }
+    .active 2 {background: #3b82f6; color: #fff; padding: 10px }
+    .active 3{background: #3b823b; color: #fff; padding: 10px }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="steps">
+      <span class="active"> 1: Account</span> |
+      <span class="active 2"> 2: Personal Details</span> |
+      <span class="active 3">3: Review</span>
+    </div>
+
+    <h3>Account</h3>
+    <form action="step2.html">
+      <label>Email Address:</label>
+      <input type="email" name="email" required>
+      <label>Password:</label>
+      <input type="password" name="password" required>
+      <label>Confirm Password:</label>
+      <input type="password" name="cpassword" required>
+      <div class="buttons">
+        <button type="submit">Next ➡</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
+</body>
+</html>

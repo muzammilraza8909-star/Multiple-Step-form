@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html>
+<head>
+  <title>Step 2: Personal Details</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .container { width: 500px; margin: auto; border: 1px solid #ccc; padding: 20px; }
+    
+    /* Step Indicator */
+    .steps { display: flex; margin-bottom: 20px; }
+    .step {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      background: #ddd;
+      font-weight: bold;
+    }
+    .active { background: #3b82f6; color: #fff; }
+    .completed { background: #28a745; color: #fff; }
+    
+    /* Form Fields */
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    /* Buttons */
+    .buttons { display: flex; justify-content: space-between; margin-top: 20px; }
+    button {
+      background: #0d6efd;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+    }
+    button:hover { background: #0b5ed7; }
+  </style>
+</head>
+<body>
+  <div class="container">
+   
+    <div class="steps">
+      <div class="step completed">Step 1: Account</div>
+      <div class="step active">Step 2: Personal Details</div>
+      <div class="step">Step 3: Your Review</div>
+    </div>
+
+   
+    <h3>Personal Details</h3>
+    <form action="step3.html">
+      <label>First Name:</label>
+      <input type="text" name="firstname" placeholder="Enter First Name" required>
+
+      <label>Last Name:</label>
+      <input type="text" name="lastname" placeholder="Enter Last Name" required>
+
+      <label>CNIC:</label>
+      <input type="text" name="cnic" placeholder="xxxxx-xxxxxxx-x" required>
+
+      <label>Social Link:</label>
+      <input type="url" name="social" placeholder="Enter Facebook/LinkedIn profile link">
+
+      <div class="buttons">
+        <button type="button" onclick="history.back()">⬅ Back</button>
+        <button type="submit">Next ➡</button> 
+</body>
+</html>
